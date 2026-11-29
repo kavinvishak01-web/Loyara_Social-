@@ -1,0 +1,113 @@
+{
+  "key": "20261129-morning",
+  "slot": "morning",
+  "pillar": "local",
+  "blog": null,
+  "linkedin_due": true,
+  "linkedin_angle": {
+    "id": "li_tip",
+    "label": "Practical tip",
+    "poster": "steps",
+    "link": "contact",
+    "brief": "Teach one practical, specific thing a business owner can do this week to get more from social media or reels (e.g. a hook formula, what to film on a shoot day, how to plan a month of posts). Give the steps. No sales pitch: at most one soft line at the end that Loyara does this for clients.",
+    "type": "education"
+  },
+  "linkedin_blog": null,
+  "post": {
+    "threads_text": "Posting your weekend offer on Saturday morning? That's late.\n\nMost people in Chennai decide where to eat, shop or take the kids by Thursday or Friday night.\n\nSo a cafe in Anna Nagar or a boutique in T. Nagar needs the weekend reel out by Thursday. Saturday is for reminders, not announcements.\n\nPlan the month around when your customers decide, not when you get free.\n\nWant a calendar built like that? Book a free consultation (link in the reply).",
+    "threads_reply": "Book a free consultation with Loyara here:",
+    "topic_tag": "Chennai",
+    "poster": {
+      "layout": "hook",
+      "eyebrow": "Chennai",
+      "headline": "Post the weekend offer by Thursday",
+      "subline": "Saturday is for reminders",
+      "visual": "calendar",
+      "items": [],
+      "icons": [],
+      "left_label": "",
+      "left_text": "",
+      "right_label": "",
+      "right_text": "",
+      "price": "",
+      "cta": "Book a free consultation"
+    },
+    "linkedin_text": "A content calendar for small business doesn't need a fancy tool. It needs one sitting and a simple plan.\n\nMost businesses post when they get time. So the page goes quiet exactly when the shop is busy. That's the real problem, not a lack of ideas.\n\nHere's how I'd plan a full month:\n\n1. Pick 4 content buckets. For a bakery in Anna Nagar: how it's made, new items, customer questions, this week's offer.\n\n2. Mark the dates that matter. Weekends, festivals, launches, the days people actually buy.\n\n3. Batch the filming. Write every reel idea down, then shoot them all in one or two content days instead of filming a little every day.\n\n4. Give each post one next step. \"DM to order.\" \"Book this weekend.\" A post without a next step is just a nice picture.\n\n5. At the end of the month, check which posts got messages, not just likes. Then do more of those.\n\nThat's it. A simple content calendar for small business is better than posting on mood, because you stop deciding every day what to post.\n\nSwipe through the 5 steps 👇\n\nThis is basically how we plan every client's month at Loyara.\n\nWhich step do you skip most: 1, 2, 3, 4 or 5?\n\n#SocialMediaMarketing #SmallBusiness #ChennaiBusiness",
+    "linkedin_comment": "Want your month planned like this? Book a free consultation:",
+    "linkedin_keyword": "content calendar for small business",
+    "linkedin_poster": {
+      "layout": "steps",
+      "eyebrow": "Content calendar",
+      "headline": "Plan a full month of posts",
+      "subline": "",
+      "visual": "",
+      "items": [
+        "Pick 4 content buckets",
+        "Mark the key dates",
+        "Batch the filming",
+        "Add one next step"
+      ],
+      "icons": [
+        "plan",
+        "calendar",
+        "camera",
+        "check"
+      ],
+      "left_label": "",
+      "left_text": "",
+      "right_label": "",
+      "right_text": "",
+      "price": "",
+      "cta": "Swipe the steps"
+    },
+    "linkedin_carousel": {
+      "title": "Content Calendar for Small Business: 5 Steps",
+      "slides": [
+        {
+          "heading": "Why your page goes quiet",
+          "body": "Most businesses post when they get time. So the page goes silent exactly when the shop gets busy.",
+          "icon": "clock",
+          "visual": ""
+        },
+        {
+          "heading": "Step 1: Pick 4 content buckets",
+          "body": "For a bakery in Anna Nagar: how it's made, new items, customer questions, this week's offer.",
+          "icon": "bulb",
+          "visual": ""
+        },
+        {
+          "heading": "Step 2: Mark key dates",
+          "body": "Weekends, festivals, launches, sale days. Plan 2-3 posts a week around them.",
+          "icon": "calendar",
+          "visual": "calendar"
+        },
+        {
+          "heading": "Step 3: Batch the filming",
+          "body": "Shoot every reel idea in one or two content days.",
+          "icon": "camera",
+          "visual": "phone"
+        },
+        {
+          "heading": "Step 4: Add one next step",
+          "body": "\"DM to order.\" \"Book this weekend.\"",
+          "icon": "chat",
+          "visual": "chat"
+        },
+        {
+          "heading": "Step 5: Messages, not likes",
+          "body": "At month end, see which posts brought enquiries. Do more of those.",
+          "icon": "chart",
+          "visual": "chart"
+        }
+      ],
+      "closing_heading": "Plan it once. Post all month.",
+      "closing_body": "Want this done for your business? Let's talk."
+    }
+  },
+  "poster": "posters/20261129-morning.png",
+  "threads_link": "https://loyaraagency.com/contact/?utm_source=threads&utm_medium=social&utm_campaign=local&utm_content=20261129-morning",
+  "linkedin_poster": "posters/20261129-morning-linkedin.png",
+  "linkedin_pdf": "posters/20261129-morning-linkedin.pdf",
+  "linkedin_link": "https://loyaraagency.com/contact/?utm_source=linkedin&utm_medium=social&utm_campaign=li_tip&utm_content=20261129-morning",
+  "created_at": "2026-11-29T08:40:40.940420+05:30"
+}
