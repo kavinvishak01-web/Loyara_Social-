@@ -301,5 +301,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Thinking of hiring a social media agency in Chennai, but scared you'll pay and get nothing you can check?",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261129-morning",
+    "slot": "morning",
+    "pillar": "local",
+    "text": "Posting your weekend offer on Saturday morning? That's late.\n\nMost people in Chennai decide where to eat, shop or take the kids by Thursday or Friday night.\n\nSo a cafe in Anna Nagar or a boutique in T. Nagar needs the weekend reel out by Thursday. Saturday is for reminders, not announcements.\n\nPlan the month around when your customers decide, not when you get free.\n\nWant a calendar built like that? Book a free consultation (link in the reply).",
+    "headline": "Post the weekend offer by Thursday",
+    "poster": "posters/20261129-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-11-29T08:41:49.355783+05:30",
+    "metrics": {},
+    "linkedin_format": "carousel",
+    "linkedin_keyword": "content calendar for small business",
+    "linkedin_urn": "urn:li:ugcPost:7532642454697598976",
+    "linkedin_angle": "li_tip",
+    "linkedin_type": "education",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "A content calendar for small business doesn't need a fancy tool. It needs one sitting and a simple plan.",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
