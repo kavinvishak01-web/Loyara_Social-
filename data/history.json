@@ -320,5 +320,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "A content calendar for small business doesn't need a fancy tool. It needs one sitting and a simple plan.",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261130-morning",
+    "slot": "morning",
+    "pillar": "pain_point",
+    "text": "Different person for reels, another for ads, another for the website?\n\nThen nobody owns the one thing you actually want: enquiries.\n\nThe reel says one thing, the ad says another, the site says a third. People get confused and leave.\n\nOne plan, one team, one goal. That's where it starts working.\n\nWant us to look at yours? Book a free consultation (link in the reply).",
+    "headline": "Reels, ads, website. Nobody owns enquiries.",
+    "poster": "posters/20261130-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-11-30T13:42:08.239248+05:30",
+    "metrics": {},
+    "linkedin_format": "image",
+    "linkedin_keyword": "social media management in Chennai",
+    "linkedin_urn": "urn:li:share:7533080416090632192",
+    "linkedin_angle": "li_problem",
+    "linkedin_type": "sales",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Social media management in Chennai: why posting more still brings no enquiries.",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
