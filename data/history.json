@@ -339,5 +339,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Social media management in Chennai: why posting more still brings no enquiries.",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261201-morning",
+    "slot": "morning",
+    "pillar": "website",
+    "text": "Your homepage has 6 buttons. Visitors pick none.\n\nThink of a dentist in Dubai. Someone lands on the site, sees Call, Book, Services, Offers, Blog and Chat all shouting at once.\n\nSo they do nothing and go back to Google.\n\nA site that converts gives one clear next step on the first screen. Everything else supports that one step.\n\nWant us to look at your site? Book a free consultation (link in the reply).",
+    "headline": "One screen. One next step.",
+    "poster": "posters/20261201-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-01T08:40:41.662471+05:30",
+    "metrics": {},
+    "linkedin_format": "carousel",
+    "linkedin_keyword": "landing page above the fold",
+    "linkedin_urn": "urn:li:ugcPost:7533366945119715328",
+    "linkedin_angle": "li_lesson",
+    "linkedin_type": "education",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Landing page above the fold: most business owners fill it with the wrong things.",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
