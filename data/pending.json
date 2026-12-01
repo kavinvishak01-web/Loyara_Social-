@@ -1,0 +1,107 @@
+{
+  "key": "20261201-morning",
+  "slot": "morning",
+  "pillar": "website",
+  "blog": null,
+  "linkedin_due": true,
+  "linkedin_angle": {
+    "id": "li_lesson",
+    "label": "Website / Meta Ads lesson",
+    "poster": "compare",
+    "link": "contact",
+    "brief": "Explain one concept about websites or Meta Ads that business owners get wrong (e.g. boost vs real campaigns, what a landing page needs above the fold, why a site loses mobile visitors). Write for business owners anywhere in the world. Teach clearly, with a simple example. No pitch.",
+    "type": "education"
+  },
+  "linkedin_blog": null,
+  "post": {
+    "threads_text": "Your homepage has 6 buttons. Visitors pick none.\n\nThink of a dentist in Dubai. Someone lands on the site, sees Call, Book, Services, Offers, Blog and Chat all shouting at once.\n\nSo they do nothing and go back to Google.\n\nA site that converts gives one clear next step on the first screen. Everything else supports that one step.\n\nWant us to look at your site? Book a free consultation (link in the reply).",
+    "threads_reply": "Book a free consultation with Loyara:",
+    "topic_tag": "Web Design",
+    "poster": {
+      "layout": "list",
+      "eyebrow": "Websites",
+      "headline": "One screen. One next step.",
+      "subline": "",
+      "visual": "",
+      "items": [
+        "One clear headline",
+        "One main button",
+        "Proof near the button",
+        "Works on a phone"
+      ],
+      "icons": [
+        "target",
+        "bolt",
+        "check",
+        "phone"
+      ],
+      "left_label": "",
+      "left_text": "",
+      "right_label": "",
+      "right_text": "",
+      "price": "",
+      "cta": "Book a free consultation"
+    },
+    "linkedin_text": "Landing page above the fold: most business owners fill it with the wrong things.\n\nAbove the fold is what a visitor sees before they scroll. That's your 5 seconds to make them stay.\n\nI think most sites use that space for a logo, a slogan and a slideshow. But the visitor came with one question: \"Can this business help me?\"\n\nSo the top of your page needs 4 things:\n\n1. A headline that says what you do and who it's for\n2. One line that says why it's worth it\n3. One main button (Book, Call or Get a quote)\n4. One small proof, like a review or a real photo\n\nExample: a dentist in Dubai. Bad version: \"Welcome to our clinic\" and a rotating banner. Better version: \"Painless dental check-ups, book in 2 minutes\" with a Book now button and a patient review right under it.\n\nSame clinic. The second one tells the visitor what to do next.\n\nWhen you design a landing page above the fold, ask one thing: if someone saw only this screen, would they know what to click?\n\nSwipe through the 5 slides above for the checklist. 👇\n\nWhich one is missing on your site: headline, button or proof?\n\n#WebDesign #SmallBusiness #DigitalMarketing",
+    "linkedin_comment": "Not sure what your first screen is telling visitors? We can look at it together in a free consultation:",
+    "linkedin_keyword": "landing page above the fold",
+    "linkedin_poster": {
+      "layout": "compare",
+      "eyebrow": "Websites",
+      "headline": "Landing page above the fold: 4 must-haves",
+      "subline": "",
+      "visual": "",
+      "items": [],
+      "icons": [],
+      "left_label": "Most sites",
+      "left_text": "Logo, slogan, slideshow",
+      "right_label": "Better",
+      "right_text": "Headline, button, proof",
+      "price": "",
+      "cta": "Swipe the checklist"
+    },
+    "linkedin_carousel": {
+      "title": "Landing Page Above the Fold: 4 Must-Haves",
+      "slides": [
+        {
+          "heading": "Visitors decide in seconds",
+          "body": "Before they scroll, people judge your page. The first screen has to answer: can this business help me?",
+          "icon": "eye",
+          "visual": "website"
+        },
+        {
+          "heading": "A headline that says what you do",
+          "body": "Say what you offer and who it's for. 'Painless dental check-ups' beats 'Welcome to our clinic'.",
+          "icon": "target",
+          "visual": ""
+        },
+        {
+          "heading": "One main button",
+          "body": "Pick one action: Book, Call or Get a quote. Six buttons mean no click.",
+          "icon": "bolt",
+          "visual": "website"
+        },
+        {
+          "heading": "A small proof",
+          "body": "A real review or a real photo near the button. It tells the visitor it's safe to click.",
+          "icon": "check",
+          "visual": ""
+        },
+        {
+          "heading": "Check it on a phone",
+          "body": "Most people will see it on a small screen. Can they still read the headline and tap the button?",
+          "icon": "phone",
+          "visual": "phone"
+        }
+      ],
+      "closing_heading": "One screen, one next step",
+      "closing_body": "If a visitor sees only your first screen, they should know what to click. Want this done for your business? Let's talk."
+    }
+  },
+  "poster": "posters/20261201-morning.png",
+  "threads_link": "https://loyaraagency.com/contact/?utm_source=threads&utm_medium=social&utm_campaign=website&utm_content=20261201-morning",
+  "linkedin_poster": "posters/20261201-morning-linkedin.png",
+  "linkedin_pdf": "posters/20261201-morning-linkedin.pdf",
+  "linkedin_link": "https://loyaraagency.com/contact/?utm_source=linkedin&utm_medium=social&utm_campaign=li_lesson&utm_content=20261201-morning",
+  "created_at": "2026-12-01T08:39:53.424717+05:30"
+}
