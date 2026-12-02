@@ -358,5 +358,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Landing page above the fold: most business owners fill it with the wrong things.",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261202-morning",
+    "slot": "morning",
+    "pillar": "mistakes",
+    "text": "3 small mistakes quietly costing a Velachery clinic enquiries.\n\nPeople check your page for 10 seconds, then decide. So:\n\n1. Bio doesn't say your area or what you do\n2. Only one way to contact you\n3. Nothing tells them the next step\n\nFix these three first. Then post.\n\nWant us to look at your page? Book a free consultation (link in the reply).",
+    "headline": "3 mistakes costing you enquiries",
+    "poster": "posters/20261202-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-02T08:39:38.354847+05:30",
+    "metrics": {},
+    "linkedin_format": "image",
+    "linkedin_keyword": "social media package for small business",
+    "linkedin_urn": "urn:li:share:7533729065615347712",
+    "linkedin_angle": "li_service",
+    "linkedin_type": "sales",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Looking for a social media package for small business that brings enquiries, not just posts?",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
