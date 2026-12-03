@@ -377,5 +377,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Looking for a social media package for small business that brings enquiries, not just posts?",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261203-morning",
+    "slot": "morning",
+    "pillar": "meta_ads",
+    "text": "Your Meta ad talks to everyone. So nobody feels it's for them.\n\nA dentist in Dubai doesn't need \"Great smiles for all!\"\nShe needs \"Teeth whitening, booking open this week.\"\n\nPick one person, one problem, one next step. That's usually where an ad starts bringing enquiries.\n\nWant us to look at your ads? DM us \"ADS\".",
+    "headline": "Who is your ad for?",
+    "poster": "posters/20261203-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-03T08:39:43.656198+05:30",
+    "metrics": {},
+    "linkedin_format": "carousel",
+    "linkedin_keyword": "ai for small business marketing",
+    "linkedin_urn": "urn:li:ugcPost:7534091476713078784",
+    "linkedin_angle": "li_ai",
+    "linkedin_type": "education",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "AI for small business marketing: where it helps, and where you still need a human.",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
