@@ -396,5 +396,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "AI for small business marketing: where it helps, and where you still need a human.",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261204-morning",
+    "slot": "morning",
+    "pillar": "myth",
+    "text": "Myth: you need a marketing plan ready before you call an agency.\n\nFact: most owners don't have one, and that's normal.\n\nThe first call is just about your business, your customers and what you want more of. Say a clinic in Velachery or a boutique in T. Nagar.\n\nThe plan comes after that, and you approve it before any work starts.\n\nBook a free consultation (link in the reply).",
+    "headline": "Plan first, then agency?",
+    "poster": "posters/20261204-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-04T08:39:09.560235+05:30",
+    "metrics": {},
+    "linkedin_format": "image",
+    "linkedin_keyword": "hiring a digital marketing agency",
+    "linkedin_urn": "urn:li:share:7534453720990957569",
+    "linkedin_angle": "li_process",
+    "linkedin_type": "sales",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Hiring a digital marketing agency feels risky because you pay first and hope it works.",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
