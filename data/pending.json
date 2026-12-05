@@ -1,0 +1,102 @@
+{
+  "key": "20261205-morning",
+  "slot": "morning",
+  "pillar": "local",
+  "blog": null,
+  "linkedin_due": true,
+  "linkedin_angle": {
+    "id": "li_blog",
+    "label": "Lesson from our latest blog article",
+    "poster": "list",
+    "link": "blog",
+    "brief": "Teach the 3 most useful takeaways from the blog article below, in your own words, using only what the article says. End by inviting readers to read the full article (link in the first comment).",
+    "type": "education"
+  },
+  "linkedin_blog": {
+    "title": "Boost Post or Ads Manager? Which One a Small Shop Should Use",
+    "url": "https://loyaraagency.com/blog/boost-post-ads-manager/"
+  },
+  "post": {
+    "threads_text": "Your customers live within a few kilometres of your shop.\n\nA cafe in Anna Nagar needs people from Anna Nagar, Mogappair and Nungambakkam to see its reel.\n\nSo views from another city don't fill a single table. Nearby reach does.\n\nWant your content shown to people who can actually walk in? Book a free consultation (link in the reply).",
+    "threads_reply": "Book a free consultation with Loyara:",
+    "topic_tag": "Chennai",
+    "poster": {
+      "layout": "hook",
+      "eyebrow": "Chennai",
+      "headline": "Reach people who can walk in",
+      "subline": "",
+      "visual": "phone",
+      "items": [],
+      "icons": [],
+      "left_label": "",
+      "left_text": "",
+      "right_label": "",
+      "right_text": "",
+      "price": "",
+      "cta": "Book a free consultation"
+    },
+    "linkedin_text": "Boost post or Ads Manager? A boost is not the cheap, light option most people think it is.\n\nHere is what I took from our latest article, so you pick the right one for your shop.\n\n1. A boost is a real ad.\nIt runs in the same auction as ads built in Ads Manager, so it has no special price. What changes is how many decisions you can make.\n\n2. You can't edit the post after approval.\nYou can change the audience, budget and duration, but not the text, photo or video. A typo in a boosted caption is a typo you are paying for. So check every number and offer date before you tap Boost.\n\n3. The goals are different.\nOn Instagram a boost gives you three goals: profile visits, website visits or messages. Ads Manager sets the objective for the whole campaign and can aim at leads or purchases.\n\nMy simple rule: start with a boost on a reel that already works, and move to Ads Manager when your questions get harder.\n\nSwipe through the carousel for the quick version 👇\n\nThis is the kind of thing we do for clients at Loyara.\n\nWhich one are you using right now: boost post or Ads Manager?\n\n#MetaAds #SmallBusiness #SocialMediaMarketing",
+    "linkedin_comment": "Read the full article on boost post vs Ads Manager here:",
+    "linkedin_keyword": "boost post or ads manager",
+    "linkedin_poster": {
+      "layout": "list",
+      "eyebrow": "New on the blog",
+      "headline": "Boost post or Ads Manager? 3 facts",
+      "subline": "",
+      "visual": "",
+      "items": [
+        "A boost is a real ad",
+        "No edits after approval",
+        "Different goals"
+      ],
+      "icons": [
+        "megaphone",
+        "cross",
+        "target"
+      ],
+      "left_label": "",
+      "left_text": "",
+      "right_label": "",
+      "right_text": "",
+      "price": "",
+      "cta": "Swipe the 3 facts"
+    },
+    "linkedin_carousel": {
+      "title": "Boost Post or Ads Manager: 3 Facts for Small Shops",
+      "slides": [
+        {
+          "heading": "A boost is a real ad",
+          "body": "Same auction as Ads Manager ads. No special price, just fewer decisions.",
+          "icon": "megaphone",
+          "visual": "phone"
+        },
+        {
+          "heading": "You can't edit it after approval",
+          "body": "Audience, budget and duration can change. Text, photo and video can't. Check every number and offer date before you boost.",
+          "icon": "cross",
+          "visual": ""
+        },
+        {
+          "heading": "The goals are different",
+          "body": "A boost offers visits or messages. Ads Manager can aim at leads or purchases.",
+          "icon": "target",
+          "visual": ""
+        },
+        {
+          "heading": "Boost a reel that works",
+          "body": "Pick one with good saves and shares. Test it with a small budget.",
+          "icon": "reel",
+          "visual": ""
+        }
+      ],
+      "closing_heading": "Boost to test. Ads Manager for leads.",
+      "closing_body": "Want this set up for your business? Let's talk."
+    }
+  },
+  "poster": "posters/20261205-morning.png",
+  "threads_link": "https://loyaraagency.com/contact/?utm_source=threads&utm_medium=social&utm_campaign=local&utm_content=20261205-morning",
+  "linkedin_poster": "posters/20261205-morning-linkedin.png",
+  "linkedin_pdf": "posters/20261205-morning-linkedin.pdf",
+  "linkedin_link": "https://loyaraagency.com/blog/boost-post-ads-manager/?utm_source=linkedin&utm_medium=social&utm_campaign=li_blog&utm_content=20261205-morning",
+  "created_at": "2026-12-05T08:38:40.903149+05:30"
+}
